@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.app-container {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 450px;
+}
+
+h1 { text-align: center; color: #333; margin-bottom: 20px; }
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input, select, button {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 100%;
+}
+
+button {
+    background-color: #5c67f2;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover { background-color: #4a54e1; }
+
+#taskList { 
+    list-style: none; 
+    padding: 0; 
+    max-height: 350px; /* ታስኮች ሲበዙ እንዲያሸብልል */
+    overflow-y: auto; 
+}
+
+#taskList li {
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 6px solid #ccc;
+    font-size: 14px;
+}
+
+.high { border-left-color: #ff4d4d; }
+.medium { border-left-color: #ffcc00; }
+.low { border-left-color: #2ecc71; }
+
+#taskList li button {
+    background-color: #ff4d4d;
+    padding: 5px 10px;
+    font-size: 12px;
+    width: auto;
+    margin-left: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .app-container { padding: 15px; }
+    h1 { font-size: 20px; }
+}
